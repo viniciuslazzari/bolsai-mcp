@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.viniciuslazzari/bolsai-mcp",
+  "description": "Brazilian financial market data for AI assistants. Query stock prices, fundamentals, dividends, FIIs, and macro indicators (Selic, IPCA, CDI) from the Brazilian market (B3, CVM, BCB) directly from Claude.",
+  "repository": {
+    "url": "https://github.com/viniciuslazzari/bolsai-mcp",
+    "source": "github"
+  },
+  "version": "0.1.4",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "bolsai-mcp",
+      "version": "0.1.4",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "description": "Your bolsai API key (free tier available at usebolsai.com)",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true,
+          "name": "BOLSAI_API_KEY"
+        }
+      ]
+    }
+  ]
+}

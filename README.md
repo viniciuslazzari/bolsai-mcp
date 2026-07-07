@@ -1,5 +1,7 @@
 # Bolsai - MCP Server
 
+<!-- mcp-name: io.github.viniciuslazzari/bolsai-mcp -->
+
 Brazilian financial market data for AI assistants. Query stock prices, fundamentals, dividends, FIIs, and macro indicators from the Brazilian market (B3, CVM, BCB) directly from Claude.
 
 ## Quick Start
