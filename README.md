@@ -1,4 +1,4 @@
-# bolsai MCP Server
+# Bolsai - MCP Server
 
 Brazilian financial market data for AI assistants. Query stock prices, fundamentals, dividends, FIIs, and macro indicators from the Brazilian market (B3, CVM, BCB) directly from Claude.
 
@@ -102,7 +102,7 @@ Price           R$ 36.19    R$ 58.42
 ## API Tiers
 
 - **Free**: 200 requests/day. Stock quotes, current fundamentals, company search.
-- **Pro** (R$ 29/month): 10,000 requests/day. All tools including history, dividends, financials, macro.
+- **Pro** (R$ 49/month): 10,000 requests/day. All tools including history, dividends, financials, macro.
 
 ## Development
 
