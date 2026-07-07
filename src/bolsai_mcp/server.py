@@ -373,14 +373,12 @@ async def screen_stocks(
 
 def main():
     """Entry point for the bolsai MCP server."""
-    api_key = os.environ.get("BOLSAI_API_KEY")
-    if not api_key:
+    if not os.environ.get("BOLSAI_API_KEY"):
         print(
-            "Error: BOLSAI_API_KEY environment variable is required.\n"
+            "Warning: BOLSAI_API_KEY not set. Tools will fail until you set it.\n"
             "Get your free API key at https://usebolsai.com",
             file=sys.stderr,
         )
-        sys.exit(1)
     mcp.run(transport="stdio")
 
 
