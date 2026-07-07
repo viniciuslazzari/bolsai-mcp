@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.viniciuslazzari/bolsai-mcp",
-  "description": "Brazilian financial market data for AI assistants. Query stock prices, fundamentals, dividends, FIIs, and macro indicators (Selic, IPCA, CDI) from the Brazilian market (B3, CVM, BCB) directly from Claude.",
+  "description": "Brazilian stock market data (B3, CVM, BCB) for AI assistants: quotes, fundamentals, dividends, FIIs.",
   "repository": {
     "url": "https://github.com/viniciuslazzari/bolsai-mcp",
     "source": "github"
